@@ -1,21 +1,21 @@
 # Публичные PR автора Eljees вне собственных репозиториев.
 author: Eljees
-updated: "2026-11-11"
-period_start: "2025-11-11"
-period_end: "2026-11-11"
+updated: "2026-11-15"
+period_start: "2025-11-15"
+period_end: "2026-11-15"
 counts:
-  merged: 136
-  merged_12_months: 136
-  open: 119
-  closed_unmerged: 40
-  total: 295
+  merged: 139
+  merged_12_months: 139
+  open: 117
+  closed_unmerged: 41
+  total: 297
   projects_with_merged: 66
   repos_touched: 133
 query:
   merged: "is:pr author:Eljees -user:Eljees is:public is:merged"
   open: "is:pr author:Eljees -user:Eljees is:public is:open"
   closed_unmerged: "is:pr author:Eljees -user:Eljees is:public is:closed is:unmerged"
-  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-11-11..2026-11-11"
+  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-11-15..2026-11-15"
 projects_with_merged:
   - 2dust/v2rayNG
   - Bachmann1234/diff_cover
