@@ -62,7 +62,7 @@
 
 **OFFZONE 2026** (20–21 августа 2026, Москва), трек **AppSec.Zone** — **«ZeroFalse для SAST: локальные LLM, evidence-gate и триаж без галлюцинаций»** / *ZeroFalse for SAST: local LLMs, evidence gating and triage without hallucinated verdicts*. Заявка подана 27 апреля, принята CFP-комитетом 14 июля.
 Страница доклада: https://offzone.moscow/program/zerofalse-for-sast-local-llms-evidence-gating-and-triage-without-hallucinated-verdicts/
-Видео: https://vkvideo.ru/video-172362100_456239390 · Презентация: https://eljees.github.io/slides/Tumanov_ZeroFalse_OFFZONE_2026.pdf · копия на сайте конференции: https://offzone.moscow/upload/iblock/b9f/4dpabonhkb2shd94u1amvqpxpqk2vgkm/AppSec_Zone_Tumanov_%D0%9EFFZONE2026.pdf
+Видео: [YouTube](https://www.youtube.com/watch?v=1-k3_9xWoNc) · [VK Видео](https://vkvideo.ru/video-172362100_456239390) · Презентация: https://eljees.github.io/slides/Tumanov_ZeroFalse_OFFZONE_2026.pdf · копия на сайте конференции: https://offzone.moscow/upload/iblock/b9f/4dpabonhkb2shd94u1amvqpxpqk2vgkm/AppSec_Zone_Tumanov_%D0%9EFFZONE2026.pdf
 
 **STF Talks** (2026) — участие подтверждено официальным письмом организаторов.
 
@@ -222,7 +222,7 @@ https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyay
 - LinkedIn — https://www.linkedin.com/in/yury-tumanov-bb55b531/
 - ёPRSTCON 2026, доклад — https://www.yoprstcon.ru/articles_manual_locB_html/11-zerofalse-llm-triage.html
 - OFFZONE 2026, страница доклада — https://offzone.moscow/program/zerofalse-for-sast-local-llms-evidence-gating-and-triage-without-hallucinated-verdicts/
-- OFFZONE 2026, видео — https://vkvideo.ru/video-172362100_456239390
+- OFFZONE 2026, видео: [YouTube](https://www.youtube.com/watch?v=1-k3_9xWoNc) · [VK Видео](https://vkvideo.ru/video-172362100_456239390)
 - OFFZONE 2026, презентация — https://eljees.github.io/slides/Tumanov_ZeroFalse_OFFZONE_2026.pdf
 - Tproger о докладе на OFFZONE 2026 — https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyayutsya-pachkami-i-k
 - ISCRA Talks 2026, программа — https://iscra-talks.ru/#tracks
