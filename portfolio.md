@@ -15,6 +15,8 @@
 
 **LinkedIn:** https://www.linkedin.com/in/yury-tumanov-bb55b531/
 
+**Sessionize:** https://sessionize.com/yury-tumanov/
+
 **Направления · Focus areas**
 
 | RU | EN |

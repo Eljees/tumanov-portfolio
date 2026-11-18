@@ -25,6 +25,7 @@ links:
   scholar: https://scholar.google.com/citations?user=iH0LwcAAAAAJ
   site: https://eljees.github.io
   github: https://github.com/Eljees
+  sessionize: https://sessionize.com/yury-tumanov/
 stack:
   model: Qwen2.5-Coder-14B-AWQ
   serving: vLLM
