@@ -1,7 +1,7 @@
 # Юрий Туманов — публикации и выступления
 ## Yuriy Tumanov — Publications and Talks
 
-Актуально на 15.11.2026 · As of 2026-11-15
+Актуально на 16.12.2026 · As of 2026-12-16
 
 ---
 
@@ -41,12 +41,14 @@
 ## Открытый код · Open source
 
 <!-- OSS-STATS -->
-**139** публичных PR приняты в сторонние репозитории за последние 12 месяцев (**15.11.2025–15.11.2026**); **117** PR открыты. За всё время: принятые патчи в **66** проектах, всего затронуто **133** репозитория; **41** PR закрыт без merge. Данные на **15.11.2026**.
+За 12 месяцев (2025-12-16 — 2026-12-16) в сторонние проекты принято **146 PR**. За тот же период GitHub учёл **276 коммитов** в публичных репозиториях. В публичных репозиториях Eljees, включая форки, зафиксировано **458 пушей**.
+
+На **16.12.2026** всего отправлено **298** публичных PR в сторонние репозитории. Принято **146**, открыто **107**, закрыто без слияния **45**. Хотя бы один PR принят в **68** из **134** репозиториев.
 <!-- /OSS-STATS -->
 
 Патчи в инструменты статического анализа, SBOM-утилиты и сканеры безопасности: pylint, astroid, rubocop, PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, isort, docformatter, flake8-bugbear, prospector, codespell, syft, grype, grype-db, scancode-toolkit, cve-bin-tool, DependencyCheck, kubescape, MobSF, OpenSCAP, conftest, sbomqs, sbomasm, cyclonedx-gomod, gcovr, kcov, slipcover, cargo-llvm-cov, go-test-coverage, diff_cover, scalac-scoverage-plugin, lizard, vale, markdownlint-cli, editorconfig-checker, language-docker, requirements-detector.
 
-Счётчик обновляется еженедельно скриптом `tools/update-oss-stats.ps1` по данным публичного поиска GitHub (`type:pr author:Eljees -user:Eljees`); полная выкладка — в [`oss.yaml`](oss.yaml).
+[Методика подсчёта](https://github.com/Eljees/eljees.github.io#github-activity) · [Данные и список проектов](oss.yaml)
 
 ## Выступления · Talks
 

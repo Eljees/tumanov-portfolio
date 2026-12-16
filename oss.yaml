@@ -1,41 +1,46 @@
-# Публичные PR автора Eljees вне собственных репозиториев.
+# Вклад в открытый код. Источник и методика: https://github.com/Eljees/eljees.github.io#github-activity
+# counts: только публичные PR автора Eljees вне собственных репозиториев.
 author: Eljees
-updated: "2026-11-15"
-period_start: "2025-11-15"
-period_end: "2026-11-15"
+updated: "2026-12-16"
+period_start: "2025-12-16"
+period_end: "2026-12-16"
 counts:
-  merged: 139
-  merged_12_months: 139
-  open: 117
-  closed_unmerged: 41
-  total: 297
-  projects_with_merged: 66
-  repos_touched: 133
+  merged: 146          # принятых pull request в чужие проекты
+  merged_12_months: 146
+  open: 107           # открытых, ожидают решения мейнтейнеров
+  closed_unmerged: 45 # закрытых без принятия
+  total: 298
+  projects_with_merged: 68   # проектов, куда приняли хотя бы один PR
+  repos_touched: 134         # всего затронутых репозиториев
 query:
   merged: "is:pr author:Eljees -user:Eljees is:public is:merged"
   open: "is:pr author:Eljees -user:Eljees is:public is:open"
+  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-12-16..2026-12-16"
   closed_unmerged: "is:pr author:Eljees -user:Eljees is:public is:closed is:unmerged"
-  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-11-15..2026-11-15"
+# Коммиты в публичных репозиториях и пуши в публичные репозитории Eljees за 12 месяцев.
+activity:
+  as_of_utc: "2026-12-16T11:52:36Z"
+  commit_contributions: 276
+  commit_repositories: 70
+  pushes: 458
+  force_pushes: 96
+  push_repositories: 98
+  public_repositories_checked: 154
 projects_with_merged:
   - 2dust/v2rayNG
-  - Bachmann1234/diff_cover
-  - CycloneDX/cyclonedx-dotnet
-  - CycloneDX/cyclonedx-gomod
-  - DefectDojo/django-DefectDojo
-  - MobSF/Mobile-Security-Framework-MobSF
-  - OpenSCAP/openscap
-  - PyCQA/docformatter
-  - PyCQA/flake8-bugbear
-  - PyCQA/isort
-  - SimonKagstrom/kcov
-  - XTLS/Xray-core
   - aboutcode-org/scancode-toolkit
   - anchore/grant
   - anchore/grype
   - anchore/grype-db
   - anchore/syft
+  - apache/nullaway
+  - Bachmann1234/diff_cover
   - codespell-project/codespell
+  - coveragepy/coveragepy
   - coverlet-coverage/coverlet
+  - CycloneDX/cyclonedx-dotnet
+  - CycloneDX/cyclonedx-gomod
+  - DefectDojo/django-DefectDojo
   - dependency-check/DependencyCheck
   - detekt/detekt
   - editorconfig-checker/editorconfig-checker
@@ -49,9 +54,11 @@ projects_with_merged:
   - koalaman/shellcheck
   - kubescape/kubescape
   - mintoolkit/mint
+  - MobSF/Mobile-Security-Framework-MobSF
   - mozilla/grcov
   - nbQA-dev/nbQA
   - open-policy-agent/conftest
+  - OpenSCAP/openscap
   - openvex/go-vex
   - oras-project/oras-go
   - ossf/allstar
@@ -61,6 +68,9 @@ projects_with_merged:
   - presidentbeef/brakeman
   - prospector-dev/prospector
   - prospector-dev/requirements-detector
+  - PyCQA/docformatter
+  - PyCQA/flake8-bugbear
+  - PyCQA/isort
   - pylint-dev/astroid
   - pylint-dev/pylint
   - reviewdog/reviewdog
@@ -70,6 +80,7 @@ projects_with_merged:
   - scoverage/scalac-scoverage-plugin
   - sigstore/gitsign
   - sigstore/helm-charts
+  - SimonKagstrom/kcov
   - spdx/spdx-online-tools
   - spdx/tools-golang
   - spotbugs/spotbugs
@@ -77,9 +88,10 @@ projects_with_merged:
   - stackrox/kube-linter
   - taiki-e/cargo-llvm-cov
   - terryyin/lizard
-  - uber/NullAway
   - vale-cli/vale
   - vimeo/psalm
   - vladopajic/go-test-coverage
+  - XTLS/Xray-core
   - yoheimuta/protolint
+  - zegl/kube-score
   - zmap/zdns
