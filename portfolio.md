@@ -88,7 +88,7 @@
 
 [Полная запись на YouTube](https://www.youtube.com/watch?v=VQJUQZAnpt8) · [Слайды (PDF)](https://eljees.github.io/slides/Tumanov_AI_IB_PGUTI_2026.pdf) · [Кадры и ИИ-иллюстрации](https://eljees.github.io/#rostelecom-pguti-2026-gallery)
 
-[Ролик «Ростелекома» (17 с)](https://t.me/rostelecom_molodezh/947) · [Фото сцены и два стоп-кадра из ролика](https://eljees.github.io/#pguti-2026-rostelecom) · [Оригинал фото ПГУТИ](https://disk.yandex.ru/d/JlTYLB4WYQVu4Q/IMG_8456.JPG) · [Публикация «Ростелекома» о докладе Юрия Туманова](https://t.me/rostelecom_molodezh/948) · [Итоги мероприятия](https://www.company.rt.ru/press/REGIONALNEWS/d480654/)
+[Ролик «Ростелекома» (17 с)](https://t.me/rostelecom_molodezh/947) · [Фото сцены, стоп-кадры (00:06 и 00:12) и две ИИ-иллюстрации по ним в стиле киберпанк](https://eljees.github.io/#pguti-2026-rostelecom) · [Оригинал фото ПГУТИ](https://disk.yandex.ru/d/JlTYLB4WYQVu4Q/IMG_8456.JPG) · [Публикация «Ростелекома» о докладе Юрия Туманова](https://t.me/rostelecom_molodezh/948) · [Итоги мероприятия](https://www.company.rt.ru/press/REGIONALNEWS/d480654/)
 
 **IEEE CCCI 2026**, 17 октября 2026, Шанхай, Китай — *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline*. Доклад по видеосвязи из Шанхая, секция **Cybersecurity 1** (14:45–16:00 по времени Китая). Конференция: 16–18 октября; полное название — International Conference on Communications, Computing, Cybersecurity, and Informatics.
 Сертификат онлайн-участия: https://eljees.github.io/assets/certificates/ccci-2026-attendance-tumanov.pdf · Программа, с. 16: https://ccci.udg.edu/CCCI2026_program_brochure_v2.pdf#page=16 · Материалы: https://eljees.github.io/#ccci-2026
