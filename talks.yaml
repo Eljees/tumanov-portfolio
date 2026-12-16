@@ -50,14 +50,17 @@
   format: in_person
   track: "Образовательный трек"
   urls:
+    organizer_video: https://t.me/rostelecom_molodezh/947
     organizer_recap: https://t.me/rostelecom_molodezh/948
+    stage_photo: https://disk.yandex.ru/d/JlTYLB4WYQVu4Q/IMG_8456.JPG
     event_press_release: https://www.company.rt.ru/press/REGIONALNEWS/d480654/
     video: https://www.youtube.com/watch?v=VQJUQZAnpt8
     slides: https://eljees.github.io/slides/Tumanov_AI_IB_PGUTI_2026.pdf
     portfolio: https://eljees.github.io/#rostelecom-pguti-2026
     gallery: https://eljees.github.io/#rostelecom-pguti-2026-gallery
-  materials: "Запись доклада, 12 слайдов, три кадра из записи и три ИИ-иллюстрации по ним."
-  note_ru: "Заголовок приведён по титульному слайду. В отчёте организатора доклад назван «ИИ в ИБ и ИБ в ИИ» и завершает образовательный трек."
+    organizer_media: https://eljees.github.io/#pguti-2026-rostelecom
+  materials: "Полная запись доклада, 12 слайдов, три кадра из записи и три ИИ-иллюстрации по ним. Фотография сцены ПГУТИ, ролик «Ростелекома» (17 с) и два стоп-кадра из него."
+  note_ru: "Заголовок приведён по титульному слайду. По сообщению «Ростелекома», Юрий Туманов завершил образовательный трек докладом «ИИ в ИБ и ИБ в ИИ»."
 
 - id: ccci-2026
   year: 2026
