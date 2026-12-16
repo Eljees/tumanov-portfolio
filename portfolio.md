@@ -17,6 +17,8 @@
 
 **Sessionize:** https://sessionize.com/yury-tumanov/
 
+[Telegram · @psychodrake](https://t.me/psychodrake) · [WeChat · el'Aria (QR)](https://eljees.github.io/assets/contacts/wechat.png)
+
 **Направления · Focus areas**
 
 | RU | EN |
@@ -262,6 +264,7 @@
 - Google Scholar — https://scholar.google.com/citations?user=iH0LwcAAAAAJ
 - Персональный сайт — https://eljees.github.io
 - LinkedIn — https://www.linkedin.com/in/yury-tumanov-bb55b531/
+- [Telegram · @psychodrake](https://t.me/psychodrake) · [WeChat · el'Aria (QR)](https://eljees.github.io/assets/contacts/wechat.png)
 - ёPRSTCON 2026, доклад — https://www.yoprstcon.ru/articles_manual_locB_html/11-zerofalse-llm-triage.html
 - OFFZONE 2026, страница доклада — https://offzone.moscow/program/zerofalse-for-sast-local-llms-evidence-gating-and-triage-without-hallucinated-verdicts/
 - OFFZONE 2026, видео: [YouTube](https://www.youtube.com/watch?v=1-k3_9xWoNc) · [VK Видео](https://vkvideo.ru/video-172362100_456239390)

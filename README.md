@@ -12,6 +12,7 @@ Registry of publications, talks and conference submissions.
 - Сайт-портфолио — **https://eljees.github.io** (исходник: [eljees.github.io](https://github.com/Eljees/eljees.github.io))
 - Google Scholar — **https://scholar.google.com/citations?user=iH0LwcAAAAAJ**
 - LinkedIn — https://www.linkedin.com/in/yury-tumanov-bb55b531/
+- [Telegram · @psychodrake](https://t.me/psychodrake) · [WeChat · el'Aria (QR)](https://eljees.github.io/assets/contacts/wechat.png)
 - Sessionize — https://sessionize.com/yury-tumanov/ (профиль спикера и история выступлений)
 - Открытый код — https://github.com/search?q=is%3Apr+author%3AEljees+-user%3AEljees&type=pullrequests
 
