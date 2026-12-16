@@ -156,6 +156,24 @@
   url: "https://youtu.be/IZNjxJoBg-c?t=26776"
   note_ru: "Выступление начинается с 7:26:14 записи трансляции."
 
+- id: msr-concurrency-2012
+  year: 2012
+  date: "2012-08-22/2012-08-29"
+  venue_ru: "Microsoft 2012 Summer School on Concurrency, Санкт-Петербург, Россия"
+  venue_en: "Microsoft 2012 Summer School on Concurrency, Saint Petersburg, Russia"
+  status: participation
+  format_ru: "Участник летней школы Microsoft Research и НИУ ИТМО по параллельному программированию"
+  format_en: "Participant in the summer school on concurrency and parallel programming organised by Microsoft Research and ITMO University"
+  urls:
+    diploma: https://eljees.github.io/assets/certificates/microsoft-concurrency-2012-tumanov.pdf
+    lecture_slides: https://homes.cs.washington.edu/~djg/msr_russia2012/
+    organizer_recap: https://www.microsoft.com/en-us/research/blog/concurrency-and-parallelism-in-the-venice-of-the-north/
+    announcement: https://habr.com/ru/companies/microsoft/articles/138095/
+    portfolio: https://eljees.github.io/#msr-concurrency-2012
+  source: "Диплом Microsoft Research на имя Yury Tumanov, 22–29 августа 2012 года. Тема исследования подтверждена аннотацией заявки в школу."
+  materials: "Диплом участника и архив слайдов преподавателей школы в Вашингтонском университете."
+  note_ru: "В заявке описан метод выявления вредоносного кода в облачных средах с помощью графов потока управления и сигнатур."
+
 - id: phd-defense-2012
   year: 2012
   venue_ru: Защита кандидатской диссертации

@@ -112,6 +112,10 @@
 
 ### 2012 и ранее
 
+**[Microsoft 2012 Summer School on Concurrency](https://eljees.github.io/#msr-concurrency-2012)**, Санкт-Петербург, 22–29 августа 2012 — участник летней школы Microsoft Research и НИУ ИТМО по параллельному программированию.
+Тема заявки — выявление вредоносного кода в облачных средах с помощью графов потока управления и сигнатур.
+[Диплом участника (PDF)](https://eljees.github.io/assets/certificates/microsoft-concurrency-2012-tumanov.pdf) · [Слайды преподавателей](https://homes.cs.washington.edu/~djg/msr_russia2012/) · [Отчёт Microsoft Research](https://www.microsoft.com/en-us/research/blog/concurrency-and-parallelism-in-the-venice-of-the-north/) · [Анонс на Хабре](https://habr.com/ru/companies/microsoft/articles/138095/)
+
 **Защита кандидатской диссертации**, 28 мая 2012, диссертационный совет ДМ 212.130.08 при НИЯУ МИФИ — запись: https://vk.com/video196891_167335441
 
 **[Microsoft Research Summer School 2011](https://eljees.github.io/#msr-summer-school-2011)**, Кембридж, Великобритания, 27 июня — 1 июля 2011 — стендовый доклад *Behavioral detection of malicious interpreted code*.
