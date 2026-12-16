@@ -187,12 +187,19 @@
 - id: skolkovo-umnik-2011
   year: 2011
   date: "2011-03-15"
-  venue_ru: «Умник сколковец», Москва, МТЦ
-  venue_en: "\"Umnik Skolkovets\" competition, Moscow"
+  venue_ru: "«УМНИК-Сколковец», Центр международной торговли, Москва"
+  venue_en: "UMNIK-Skolkovets competition, World Trade Center Moscow"
+  title_ru: "Система детектирования вредоносного интерпретируемого кода на основе поведенческого анализа"
+  title_en: "A system for detecting malicious interpreted code using behavioural analysis"
   status: delivered
   award_ru: победитель конкурса «Кадровый резерв молодых учёных и специалистов "Сколково"», 15.03.2011
   source: автореферат, апробация работы
-  note_ru: "К этому событию относится сохранённая презентация «Туманов_Сколково.ppt»."
+  urls:
+    slides: https://eljees.github.io/slides/Tumanov_UMNIK_Skolkovo_2011.pdf
+    event_press_release: https://dochub.sk.ru/news/b/pressreleases/archive/2011/03/16/sostoyalsya-pervyy-superfinal-umnikskolkovec.aspx
+    portfolio: https://eljees.github.io/#skolkovo-umnik-2011
+  materials: "Презентация Ю. М. Туманова (НИЯУ МИФИ, кафедра 42), 9 слайдов. Пресс-релиз фонда о суперфинале от 16 марта 2011 года."
+  note_ru: "Исходная презентация «Туманов_Сколково.ppt» сохранена 14 марта 2011 года."
 
 - id: technopark-mephi-2011
   year: 2011
