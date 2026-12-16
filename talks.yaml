@@ -170,9 +170,18 @@
   venue_en: Microsoft Research Summer School 2011, Cambridge, UK
   title_en: "Behavioral detection of malicious interpreted code"
   status: delivered
-  url: http://blogs.msdn.com/b/msr_er/archive/2011/07/12/top-students-descend-on-microsoft-research-cambridge.aspx
-  source: автореферат, апробация работы
-  note_ru: "Отдельно в архиве лежит пакет piter_microsoft_2012 (abstract и synopsis по методике верификации ПО для облачных сред) — более поздняя заявка, к этой школе не относится."
+  format_ru: "Стендовый доклад, НИЯУ МИФИ"
+  format_en: "Poster presentation, MEPhI"
+  urls:
+    event: https://www.microsoft.com/en-us/research/event/phd-summer-school-2011/
+    programme: https://www.microsoft.com/en-us/research/event/phd-summer-school-2011/agenda/
+    poster: https://eljees.github.io/slides/Tumanov_MSR_Cambridge_2011_Poster.pdf
+    organizer_recap: https://www.microsoft.com/en-us/research/blog/top-students-descend-on-microsoft-research-cambridge/
+    bibliography: https://lib-repository.mephi.ru/abstracts_of_dissertations_mephi/Tumanov_Zaschita_sred_oblachnyh_vychislenij_putem_verifikacii_2012.pdf#page=19
+    portfolio: https://eljees.github.io/#msr-summer-school-2011
+  source: "Автореферат диссертации Ю. М. Туманова, с. 6 и 19 (п. 9). В отчёте Microsoft Research от 12 июля 2011 года Yury Tumanov указан в подписи к общей фотографии."
+  materials: "Англоязычный постер формата A1. В PDF перенесён первый лист исходного файла !Poster_Tumanov.vsd."
+  note_ru: "Microsoft 2012 Summer School on Concurrency в Санкт-Петербурге — отдельное мероприятие."
 
 - id: svoe-delo-2011
   year: 2011

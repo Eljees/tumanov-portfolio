@@ -221,10 +221,13 @@
 - id: msr-2011-abstract
   year: 2011
   status: published
-  venue_ru: "Microsoft Research Summer School 2011, Кембридж — электронная публикация"
+  venue_ru: "Microsoft Research Summer School 2011, Кембридж — стендовый доклад"
   title_en: "Behavioral detection of malicious interpreted code"
   authors: [Yury Tumanov]
-  url: http://blogs.msdn.com/b/msr_er/archive/2011/07/12/top-students-descend-on-microsoft-research-cambridge.aspx
+  url: https://eljees.github.io/slides/Tumanov_MSR_Cambridge_2011_Poster.pdf
+  source: "Автореферат диссертации Ю. М. Туманова, с. 19, п. 9."
+  source_url: https://lib-repository.mephi.ru/abstracts_of_dissertations_mephi/Tumanov_Zaschita_sred_oblachnyh_vychislenij_putem_verifikacii_2012.pdf#page=19
+  event_url: https://www.microsoft.com/en-us/research/blog/top-students-descend-on-microsoft-research-cambridge/
 
 - id: ruscrypto-2009-abstract
   year: 2009

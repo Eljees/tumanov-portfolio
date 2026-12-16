@@ -114,7 +114,9 @@
 
 **Защита кандидатской диссертации**, 28 мая 2012, диссертационный совет ДМ 212.130.08 при НИЯУ МИФИ — запись: https://vk.com/video196891_167335441
 
-**Microsoft Research Summer School 2011**, Кембридж, Великобритания, 27 июня — 1 июля 2011 — *Behavioral detection of malicious interpreted code*.
+**[Microsoft Research Summer School 2011](https://eljees.github.io/#msr-summer-school-2011)**, Кембридж, Великобритания, 27 июня — 1 июля 2011 — стендовый доклад *Behavioral detection of malicious interpreted code*.
+Юрий Туманов, НИЯУ МИФИ. Выявление вредоносного поведения в JavaScript по графу потока управления программы и поведенческим сигнатурам.
+[Постер (PDF, A1)](https://eljees.github.io/slides/Tumanov_MSR_Cambridge_2011_Poster.pdf) · [Программа школы](https://www.microsoft.com/en-us/research/event/phd-summer-school-2011/agenda/) · [Отчёт Microsoft с общей фотографией](https://www.microsoft.com/en-us/research/blog/top-students-descend-on-microsoft-research-cambridge/)
 
 **[«УМНИК-Сколковец»](https://eljees.github.io/#skolkovo-umnik-2011)**, Центр международной торговли, Москва, 15 марта 2011 — победитель конкурса «Кадровый резерв молодых учёных и специалистов „Сколково“».
 Проект «Система детектирования вредоносного интерпретируемого кода на основе поведенческого анализа».
@@ -198,7 +200,7 @@
 
 **Научная сессия НИЯУ МИФИ-2011. Аннотации докладов. Т. 3.** — М.: НИЯУ МИФИ, 2010, с. 165. ISBN 978-5-7262-1385-9 — «Выявление интерпретируемого вредоносного кода на основе поведенческих сигнатур».
 
-**Microsoft Research Summer School 2011**, Кембридж — *Behavioral detection of malicious interpreted code*: http://blogs.msdn.com/b/msr_er/archive/2011/07/12/top-students-descend-on-microsoft-research-cambridge.aspx
+**Yury Tumanov. [Behavioral detection of malicious interpreted code](https://eljees.github.io/slides/Tumanov_MSR_Cambridge_2011_Poster.pdf)**. Стендовый доклад, [Microsoft Research Summer School 2011](https://www.microsoft.com/en-us/research/event/phd-summer-school-2011/), Кембридж. [Библиографическая запись в автореферате, с. 19, п. 9](https://lib-repository.mephi.ru/abstracts_of_dissertations_mephi/Tumanov_Zaschita_sred_oblachnyh_vychislenij_putem_verifikacii_2012.pdf#page=19).
 
 **Сборник аннотаций работ 7-й Курчатовской молодёжной научной школы**, РНЦ «Курчатовский институт», 10–12 ноября 2009, Москва, с. 157 — «Использование поведенческого анализа для выявления вредоносного кода, на примере JavaScript сценариев». НИЯУ МИФИ, кафедра «Криптология и дискретная математика».
 
