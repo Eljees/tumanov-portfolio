@@ -82,13 +82,17 @@
 
 [Видео на YouTube](https://www.youtube.com/watch?v=_ccl3NrUb_Q) · [Кадры и ИИ-иллюстрации](https://eljees.github.io/#kib-2026-mephi-gallery) · [Фотографии сборника](https://eljees.github.io/#kib-2026-books) · [Программа секции](https://kib.mephi.ru/assets/program/pr2026napr4.pdf) · [Тезисы](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17)
 
+**[День «Ростелекома» в ПГУТИ](https://eljees.github.io/#rostelecom-pguti-2026)**, 24 ноября 2026, Самара — **«ИИ в ИБ: всё есть яд и всё есть лекарство»** / *AI in information security: everything is poison, everything is medicine*. В завершение образовательного трека Юрий Туманов показал, как ZeroFalse проверяет выводы локальной модели по коду. В эксперименте удалось автоматически разобрать 55,5 % из 2 546 предупреждений статического анализатора.
+
+[Видео на YouTube](https://www.youtube.com/watch?v=VQJUQZAnpt8) · [Слайды (PDF)](https://eljees.github.io/slides/Tumanov_AI_IB_PGUTI_2026.pdf) · [Кадры и ИИ-иллюстрации](https://eljees.github.io/#rostelecom-pguti-2026-gallery) · [Отчёт организатора](https://t.me/rostelecom_molodezh/948) · [Итоги мероприятия](https://www.company.rt.ru/press/REGIONALNEWS/d480654/)
+
 **IEEE CCCI 2026**, 17 октября 2026, Шанхай, Китай — *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline*. Доклад по видеосвязи из Шанхая, секция **Cybersecurity 1** (14:45–16:00 по времени Китая). Конференция: 16–18 октября; полное название — International Conference on Communications, Computing, Cybersecurity, and Informatics.
 Сертификат онлайн-участия: https://eljees.github.io/assets/certificates/ccci-2026-attendance-tumanov.pdf · Программа, с. 16: https://ccci.udg.edu/CCCI2026_program_brochure_v2.pdf#page=16 · Материалы: https://eljees.github.io/#ccci-2026
 
 *Presented by video link from Shanghai on 17 October 2026, Cybersecurity 1. Certificate of online attendance issued by IEEE CCCI 2026. Proceedings publication and DOI are pending.*
 
 **ISCRA Talks 2026** (19 сентября 2026, Конгресс-холл МГТУ им. Н. Э. Баумана, Москва), зал «Квант», 16:45–17:30 — **«Не все дефекты одинаковы: как структура SAST-находки ломает LLM-триаж»** / *Not all defects are alike: how the structure of a SAST finding breaks LLM triage*. Срабатывания SAST делятся на два типа по форме доказательства: **property** — нарушение факта в одной точке кода (например, пароль в исходнике), **trace** — путь данных от источника ко входу опасной операции. Эксперимент на 38 классах дефектов: один универсальный вопрос «покажи путь атаки» похоронил 140 из 363 реальных уязвимостей — «похоронил» значит закрыл реальную уязвимость как ложное срабатывание. В докладе — роутер (маршрутизатор) по структуре доказательства, семь подтипов property-сработок P0–P6, evidence-gate (правило «перечисли факты до вердикта») и экзамен против 2 546 решений людей.
-Программа конференции: https://iscra-talks.ru/#tracks · Презентация: https://eljees.github.io/slides/Tumanov_ZeroFalse_ISCRA_2026.pdf
+Программа конференции: https://iscra-talks.ru/#tracks · Презентация: https://eljees.github.io/slides/Tumanov_ZeroFalse_ISCRA_2026.pdf · [Фотографии выступления](https://eljees.github.io/#talk-photos) · фото @romanpnn
 
 **ёPRSTCON 2026** (май 2026, трек locB «Магистраль») — **«От мешка false positive до нормального вердикта: паяем ZeroFalse-inspired LLM-триаж на локальных моделях»**. Видео, слайды и транскрипт: https://www.yoprstcon.ru/articles_manual_locB_html/11-zerofalse-llm-triage.html
 
