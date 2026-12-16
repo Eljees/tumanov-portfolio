@@ -20,9 +20,14 @@
   venue: "IEEE ICCC 2026 — 12th Int. Conference on Computer and Communications, Chengdu, 11–14.12.2026"
   paper_id: IC012
   title_en: "Evidence-Anchored LLM Triage for Static Application Security Testing in CI/CD Pipelines"
-  status: awaiting_decision
+  status: accepted
   timeline: "подано 03.05.2026 (EasyChair), предварительная экспертиза пройдена 15.05, рецензия 39/60 получена 12.06, ревизия и Response to Reviewers отправлены 13.06, получение подтверждено 15.06"
   results: "75 727 уникальных находок; precision 98,5 %, recall 74,6 %, F1 0,85 для класса Confirmed, Unknown 9,6 %"
+  presentation_date: "2026-12-12"
+  presentation_status: delivered
+  presentation_format: in_person
+  note_ru: "Очный доклад IC012 состоялся 12 декабря в Чэнду, Oral Session 2. Запись, слайды и фотографии указаны в talks.yaml."
+  url: https://www.iccc.org/program.html
 
 - id: offzone-2026
   venue: "OFFZONE 2026, Москва, 20–21.08.2026"

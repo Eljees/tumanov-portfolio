@@ -52,6 +52,12 @@
 
 ### 2026
 
+**IEEE ICCC 2026**, 12 декабря 2026, Чэнду, Китай — *Evidence-Anchored LLM Triage for Static Application Security Testing in CI/CD Pipelines*. Очный доклад IC012, Oral Session 2, зал Yuerong. На примере 746 предупреждений SAST разобраны расхождения между оценками языковой модели и эксперта и способы проверить выводы по коду или конфигурации.
+
+*Presented in person in Chengdu on 12 December 2026. The talk compares model and expert decisions on 746 SAST alerts and shows how to check the evidence behind each verdict.*
+
+[Видео на YouTube](https://www.youtube.com/watch?v=9fNWCXnYSmU) · [Слайды (PDF)](https://eljees.github.io/slides/ICCC_2026_IC012_Tumanov.pdf) · [Фотографии и ИИ-иллюстрации](https://eljees.github.io/#iccc-2026-gallery) · [Расписание конференции](https://www.iccc.org/program.html)
+
 **IEEE CCCI 2026**, 17 октября 2026, Шанхай, Китай — *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline*. Доклад по видеосвязи из Шанхая, секция **Cybersecurity 1** (14:45–16:00 по времени Китая). Конференция: 16–18 октября; полное название — International Conference on Communications, Computing, Cybersecurity, and Informatics.
 Сертификат онлайн-участия: https://eljees.github.io/assets/certificates/ccci-2026-attendance-tumanov.pdf · Программа, с. 16: https://ccci.udg.edu/CCCI2026_program_brochure_v2.pdf#page=16 · Материалы: https://eljees.github.io/#ccci-2026
 
@@ -175,12 +181,13 @@ https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyay
 
 ## Заявки и подачи 2026 · Submission pipeline 2026
 
-Базовый срез заявок — 8 сентября 2026 года; сведения о состоявшемся CCCI 2026 и материалах обновлены 30 октября 2026 года.
+Базовый срез заявок — 8 сентября 2026 года. Данные CCCI 2026 обновлены 30 октября, данные ICCC 2026 сверены 16 декабря 2026 года.
 
 ### Принято
 
 | Площадка · Venue | Работа · Work | Решение |
 |---|---|---|
+| **IEEE ICCC 2026**, Чэнду, 11–14.12.2026 | *Evidence-Anchored LLM Triage for Static Application Security Testing in CI/CD Pipelines* (IC012) | Принято. [Очный доклад состоялся 12 декабря](https://eljees.github.io/#iccc-2026) |
 | **CCCI 2026** | *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline* (EDAS #1571283070) | **Принято 4 сентября 2026; доклад состоялся 17 октября по видеосвязи из Шанхая.** Сертификат участия опубликован; сборник и DOI ожидаются |
 | **OFFZONE 2026**, трек AppSec.Zone | «ZeroFalse для SAST: локальные LLM, evidence-gate и triage без галлюцинаций» | **Принято 14 июля 2026**, доклад состоялся 20–21 августа |
 
@@ -188,7 +195,6 @@ https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyay
 
 | Площадка · Venue | Работа · Work | Состояние |
 |---|---|---|
-| **IEEE ICCC 2026**, Чэнду, 11–14.12.2026 | *Evidence-Anchored LLM Triage for SAST in CI/CD Pipelines* (IC012) | Предварительная экспертиза пройдена 15 мая, рецензия 39/60 получена 12 июня, ревизия и Response to Reviewers отправлены 13 июня и приняты к рассмотрению 15 июня |
 | **ZeroNights 2026** | «Не верь LLM на слово: как прикрутить SAST, CWE и уламывание локальной модели» | Заявка получена 6 июня 2026, решения пока нет |
 
 ### Отклонено
