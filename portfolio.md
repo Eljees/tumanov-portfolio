@@ -50,6 +50,22 @@
 
 [Методика подсчёта](https://github.com/Eljees/eljees.github.io#github-activity) · [Данные и список проектов](oss.yaml)
 
+## В фокусе медиа · In the media
+
+**Tproger · 18 сентября 2026 · Экспертный комментарий**
+
+[«AI пишет, AI проверяет: почему уязвимости появляются пачками и как понять, какие из них настоящие»](https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyayutsya-pachkami-i-k)
+
+Автор статьи — Ислам Виндижев.
+
+Юрий Туманов объясняет, как сверить вывод языковой модели с исходным кодом и когда передать предупреждение SAST на проверку специалисту.
+
+*Yury Tumanov explains how to check a language model’s assessment against the source code and when a SAST alert needs human review.*
+
+[Доклад на OFFZONE 2026](https://eljees.github.io/#offzone-2026)
+
+---
+
 ## Выступления · Talks
 
 ### 2026
@@ -174,11 +190,6 @@
 
 **«РусКрипто'2009»** — «Разработка программы обнаружения вредоносных сценариев JavaScript на основе поведенческих сигнатур»: http://www.ruscrypto.org/sources/conference/rc2009/
 
-## Пресса о работе · Press coverage
-
-**Tproger, 18 сентября 2026** — «AI пишет, AI проверяет: почему уязвимости появляются пачками и как понять, какие из них настоящие», автор Ислам Виндижев. Материал с экспертными комментариями Юрия Туманова по теме доклада на OFFZONE 2026: поток сработок SAST, почему уверенному ответу модели верить нельзя, evidence-gate как требование перечислить проверяемые улики до вердикта, принцип «автоматизируем только обратимые решения».
-https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyayutsya-pachkami-i-k
-
 ---
 
 ## Заявки и подачи 2026 · Submission pipeline 2026
@@ -234,7 +245,6 @@ https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyay
 - OFFZONE 2026, страница доклада — https://offzone.moscow/program/zerofalse-for-sast-local-llms-evidence-gating-and-triage-without-hallucinated-verdicts/
 - OFFZONE 2026, видео: [YouTube](https://www.youtube.com/watch?v=1-k3_9xWoNc) · [VK Видео](https://vkvideo.ru/video-172362100_456239390)
 - OFFZONE 2026, презентация — https://eljees.github.io/slides/Tumanov_ZeroFalse_OFFZONE_2026.pdf
-- Tproger о докладе на OFFZONE 2026 — https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyayutsya-pachkami-i-k
 - ISCRA Talks 2026, программа — https://iscra-talks.ru/#tracks
 - ISCRA Talks 2026, презентация — https://eljees.github.io/slides/Tumanov_ZeroFalse_ISCRA_2026.pdf
 - Positive Hack Days 2024, запись — https://vk.com/video-28022322_456240844
