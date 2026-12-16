@@ -1,4 +1,17 @@
 # Публикации / Publications. status: published | in_press | submitted | pitched | draft | to_verify
+- id: kib-2026-mephi
+  year: 2026
+  status: published
+  title_ru: "Метод доказательного триажа предупреждений статического анализа на основе проверки свойств и инвариантов безопасности с использованием локальных языковых моделей"
+  authors: [Туманов Ю. М.]
+  venue_ru: "Кибернетика и информационная безопасность (КИБ-2026). Сборник научных трудов в 3 т. М. — НИЯУ МИФИ, 2026. Т. 2. С. 16–17."
+  pages: "с. 16–17"
+  isbn: "978-5-7262-3309-3"
+  presentation_date: "2026-12-03"
+  url_pdf: https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17
+  url_programme: https://kib.mephi.ru/assets/program/pr2026napr4.pdf
+  note_ru: "Локальная языковая модель находит в коде факты для проверки предупреждения SAST. Программа сверяет их с исходным кодом и применяет правило. Если доказательств недостаточно, предупреждение разбирает специалист."
+
 - id: ccci-2026
   year: 2026
   status: in_press

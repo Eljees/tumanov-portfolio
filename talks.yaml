@@ -19,6 +19,26 @@
   materials: "Запись очного доклада, 10 слайдов, три фотографии и три киберпанк-иллюстрации по ним."
   note_ru: "На примере 746 предупреждений SAST рассмотрены расхождения между оценками языковой модели и эксперта. Время секции указано по финальной программе (с. 37)."
 
+- id: kib-2026-mephi
+  year: 2026
+  date: "2026-12-03"
+  conference_dates: "2026-12-02/2026-12-03"
+  venue_ru: "IV Всероссийская научно-техническая конференция «Кибернетика и информационная безопасность» (КИБ-2026), НИЯУ МИФИ, Москва"
+  venue_en: "4th All-Russian Scientific and Technical Conference on Cybernetics and Information Security (KIB 2026), NRNU MEPhI, Moscow"
+  title_ru: "Метод доказательного триажа предупреждений статического анализа на основе проверки свойств и инвариантов безопасности с использованием локальных языковых моделей"
+  status: delivered
+  format: in_person
+  track: "Направление № 4 «Безопасность разработки программного обеспечения», аудитория К-312"
+  urls:
+    programme: https://kib.mephi.ru/assets/program/pr2026napr4.pdf
+    proceedings: https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17
+    video: https://www.youtube.com/watch?v=_ccl3NrUb_Q
+    portfolio: https://eljees.github.io/#kib-2026-mephi
+    gallery: https://eljees.github.io/#kib-2026-mephi-gallery
+    books: https://eljees.github.io/#kib-2026-books
+  materials: "Видеозапись, три кадра из записи, две фотографии программы и сборника, пять ИИ-иллюстраций по кадрам и фотографиям."
+  note_ru: "Второй доклад в программе секции. Ю. М. Туманов, ПАО «Ростелеком»."
+
 - id: ccci-2026
   year: 2026
   date: "2026-10-17"

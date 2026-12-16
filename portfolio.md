@@ -76,6 +76,12 @@
 
 [Видео на YouTube](https://www.youtube.com/watch?v=9fNWCXnYSmU) · [Слайды (PDF)](https://eljees.github.io/slides/ICCC_2026_IC012_Tumanov.pdf) · [Фотографии и ИИ-иллюстрации](https://eljees.github.io/#iccc-2026-gallery) · [Расписание конференции](https://www.iccc.org/program.html)
 
+**[КИБ-2026](https://eljees.github.io/#kib-2026-mephi)**, 3 декабря 2026, НИЯУ МИФИ, Москва — **«Метод доказательного триажа предупреждений статического анализа на основе проверки свойств и инвариантов безопасности с использованием локальных языковых моделей»**. Ю. М. Туманов, ПАО «Ростелеком». Очный доклад на секции № 4 «Безопасность разработки программного обеспечения», аудитория К-312.
+
+*Presented in person at MEPhI in Moscow on 3 December 2026. A local language model extracts evidence from source code. A program verifies that evidence and applies a decision rule. Unresolved SAST alerts go to a specialist.*
+
+[Видео на YouTube](https://www.youtube.com/watch?v=_ccl3NrUb_Q) · [Кадры и ИИ-иллюстрации](https://eljees.github.io/#kib-2026-mephi-gallery) · [Фотографии сборника](https://eljees.github.io/#kib-2026-books) · [Программа секции](https://kib.mephi.ru/assets/program/pr2026napr4.pdf) · [Тезисы](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17)
+
 **IEEE CCCI 2026**, 17 октября 2026, Шанхай, Китай — *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline*. Доклад по видеосвязи из Шанхая, секция **Cybersecurity 1** (14:45–16:00 по времени Китая). Конференция: 16–18 октября; полное название — International Conference on Communications, Computing, Cybersecurity, and Informatics.
 Сертификат онлайн-участия: https://eljees.github.io/assets/certificates/ccci-2026-attendance-tumanov.pdf · Программа, с. 16: https://ccci.udg.edu/CCCI2026_program_brochure_v2.pdf#page=16 · Материалы: https://eljees.github.io/#ccci-2026
 
@@ -129,6 +135,8 @@
 ## Публикации · Publications
 
 ### 2026
+
+**[«Метод доказательного триажа предупреждений статического анализа на основе проверки свойств и инвариантов безопасности с использованием локальных языковых моделей»](https://eljees.github.io/#kib-2026-paper)** — Туманов Ю. М. // Кибернетика и информационная безопасность (КИБ-2026). Сборник научных трудов в 3 т. М. — НИЯУ МИФИ, 2026. Т. 2. С. 16–17. ISBN 978-5-7262-3309-3 (т. 2). [Тезисы в сборнике МИФИ (PDF)](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17).
 
 **«Искусственный интеллект в арсенале нарушителя: анализ новых вызовов информационной безопасности»** — Коркин И. Ю., Туманов Ю. М., Докучаева О. Н. // «Вопросы кибербезопасности», 2026, № 4 (74), с. 64–70 (ВАК, РИНЦ). DOI: 10.21681/2311-3456-2026-4-64-70. Статья: https://cyberrus.info/wp-content/uploads/2026/09/ВК-4-2026_4_Сборка-2_лёгкий_7_Коркин.pdf · номер: https://cyberrus.info/№-4-74/ Путь статьи: заявка 1 апреля → заключение о возможности открытой публикации и антиплагиат → финальный пакет 7 мая → вычитка 9 августа → вёрстка 18 августа → тиражирование 21–25 августа 2026.
 
@@ -194,13 +202,14 @@
 
 ## Заявки и подачи 2026 · Submission pipeline 2026
 
-Базовый срез заявок — 8 сентября 2026 года. Данные CCCI 2026 обновлены 30 октября, данные ICCC 2026 сверены 16 декабря 2026 года.
+Базовый срез заявок — 8 сентября 2026 года. Данные CCCI 2026 обновлены 30 октября, данные ICCC 2026 и КИБ-2026 сверены 16 декабря 2026 года.
 
 ### Принято
 
 | Площадка · Venue | Работа · Work | Решение |
 |---|---|---|
 | **IEEE ICCC 2026**, Чэнду, 11–14.12.2026 | *Evidence-Anchored LLM Triage for Static Application Security Testing in CI/CD Pipelines* (IC012) | Принято. [Очный доклад состоялся 12 декабря](https://eljees.github.io/#iccc-2026) |
+| **КИБ-2026**, НИЯУ МИФИ, Москва, 2–3.12.2026 | «Метод доказательного триажа предупреждений статического анализа на основе проверки свойств и инвариантов безопасности с использованием локальных языковых моделей» | [Очный доклад состоялся 3 декабря](https://eljees.github.io/#kib-2026-mephi). [Тезисы опубликованы](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17) |
 | **CCCI 2026** | *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline* (EDAS #1571283070) | **Принято 4 сентября 2026; доклад состоялся 17 октября по видеосвязи из Шанхая.** Сертификат участия опубликован; сборник и DOI ожидаются |
 | **OFFZONE 2026**, трек AppSec.Zone | «ZeroFalse для SAST: локальные LLM, evidence-gate и triage без галлюцинаций» | **Принято 14 июля 2026**, доклад состоялся 20–21 августа |
 
