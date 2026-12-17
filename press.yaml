@@ -1,4 +1,28 @@
 # В фокусе медиа / In the media. Материалы, написанные другими авторами.
+- id: rt-portal-iccc-2026
+  date: "2026-12-16"
+  outlet: Внутренний портал Ростелекома
+  section: Новости инфобеза
+  title_ru: "Эксперт ИБ выступил на конференции по компьютерным наукам и коммуникациям в Китае"
+  url: https://eljees.github.io/#rt-portal-iccc-2026
+  about: iccc-2026
+  role: featured_speaker
+  photo: https://eljees.github.io/assets/photos/press/iccc-2026-chengdu.jpg
+  title_en: "Information security expert speaks at a conference on computers and communications in China"
+  note_ru: "Сколько времени экономит языковая модель и сколько уязвимостей она пропускает? На IEEE ICCC в Чэнду Юрий Туманов предложил сравнить, как специалисты проверяют одни и те же предупреждения с подсказками ИИ и без них."
+  note_en: "How much time does a language model save, and how many vulnerabilities does it miss? At IEEE ICCC in Chengdu, Yury Tumanov proposed comparing how specialists review the same alerts with and without AI assistance."
+- id: rt-portal-ccci-2026
+  date: "2026-11-03"
+  outlet: Внутренний портал Ростелекома
+  section: Новости инфобеза
+  title_ru: "Эксперт «Ростелекома» выступил на международной конференции CCCI 2026 в Китае"
+  url: https://eljees.github.io/#rt-portal-ccci-2026
+  about: ccci-2026
+  role: featured_speaker
+  photo: https://eljees.github.io/assets/photos/press/ccci-2026-shanghai.jpg
+  title_en: "Rostelecom expert speaks at the international CCCI 2026 conference in China"
+  note_ru: "Кто принимает окончательное решение — модель или человек? После доклада о ZeroFalse на IEEE CCCI Юрий Туманов ответил на вопрос из аудитории и объяснил, как проверить выводы ИИ по коду."
+  note_en: "Who makes the final decision, the model or the human? After his ZeroFalse talk at IEEE CCCI, Yury Tumanov answered a question from the audience and explained why a reviewer needs to check the model’s reasoning against the code."
 - id: tproger-2026-09-offzone
   date: "2026-09-18"
   outlet: Tproger

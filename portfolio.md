@@ -54,6 +54,30 @@
 
 ## В фокусе медиа · In the media
 
+**Внутренний портал Ростелекома · 16 декабря 2026 · Новости инфобеза**
+
+[Эксперт ИБ выступил на конференции по компьютерным наукам и коммуникациям в Китае](https://eljees.github.io/#rt-portal-iccc-2026)
+
+Сколько времени экономит языковая модель и сколько уязвимостей она пропускает? На IEEE ICCC в Чэнду Юрий Туманов предложил сравнить, как специалисты проверяют одни и те же предупреждения с подсказками ИИ и без них.
+
+*Rostelecom internal portal · 16 December 2026 · Information security expert speaks at a conference on computers and communications in China*
+
+*How much time does a language model save, and how many vulnerabilities does it miss? At IEEE ICCC in Chengdu, Yury Tumanov proposed comparing how specialists review the same alerts with and without AI assistance.*
+
+[Доклад в Чэнду и видеозапись](https://eljees.github.io/#iccc-2026) · [Фото](https://eljees.github.io/assets/photos/press/iccc-2026-chengdu.jpg)
+
+**Внутренний портал Ростелекома · 3 ноября 2026 · Новости инфобеза**
+
+[Эксперт «Ростелекома» выступил на международной конференции CCCI 2026 в Китае](https://eljees.github.io/#rt-portal-ccci-2026)
+
+Кто принимает окончательное решение — модель или человек? После доклада о ZeroFalse на IEEE CCCI Юрий Туманов ответил на вопрос из аудитории и объяснил, как проверить выводы ИИ по коду.
+
+*Rostelecom internal portal · 3 November 2026 · Rostelecom expert speaks at the international CCCI 2026 conference in China*
+
+*Who makes the final decision, the model or the human? After his ZeroFalse talk at IEEE CCCI, Yury Tumanov answered a question from the audience and explained why a reviewer needs to check the model’s reasoning against the code.*
+
+[Доклад из Шанхая и материалы](https://eljees.github.io/#ccci-2026) · [Фото](https://eljees.github.io/assets/photos/press/ccci-2026-shanghai.jpg)
+
 **Tproger · 18 сентября 2026 · Экспертный комментарий**
 
 [«AI пишет, AI проверяет: почему уязвимости появляются пачками и как понять, какие из них настоящие»](https://tproger.ru/articles/ai-piwet-ai-proveryaet-pochemu-uyazvimosti-poyavlyayutsya-pachkami-i-k)
