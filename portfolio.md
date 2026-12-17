@@ -100,7 +100,7 @@
 
 *Presented in person in Chengdu on 12 December 2026. The talk compares model and expert decisions on 746 SAST alerts and shows how to check the evidence behind each verdict.*
 
-[Видео на YouTube](https://www.youtube.com/watch?v=9fNWCXnYSmU) · [Слайды (PDF)](https://eljees.github.io/slides/ICCC_2026_IC012_Tumanov.pdf) · [Фотографии и ИИ-иллюстрации](https://eljees.github.io/#iccc-2026-gallery) · [Расписание конференции](https://www.iccc.org/program.html)
+[Видео на YouTube](https://www.youtube.com/watch?v=9fNWCXnYSmU) · [Слайды (PDF)](https://eljees.github.io/slides/ICCC_2026_IC012_Tumanov.pdf) · [Фотографии и ИИ-иллюстрации](https://eljees.github.io/#iccc-2026-gallery) · [Расписание конференции](https://www.iccc.org/program.html) · [Пост в LinkedIn](https://www.linkedin.com/posts/yury-tumanov-bb55b531_appsec-sast-share-7539064266088202241-cnza/)
 
 **[КИБ-2026](https://eljees.github.io/#kib-2026-mephi)**, 3 декабря 2026, НИЯУ МИФИ, Москва — **«Метод доказательного триажа предупреждений статического анализа на основе проверки свойств и инвариантов безопасности с использованием локальных языковых моделей»**. Ю. М. Туманов, ПАО «Ростелеком». Очный доклад на секции № 4 «Безопасность разработки программного обеспечения», аудитория К-312.
 
