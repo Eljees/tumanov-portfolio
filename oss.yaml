@@ -1,31 +1,31 @@
 # Вклад в открытый код. Источник и методика: https://github.com/Eljees/eljees.github.io#github-activity
 # counts: только публичные PR автора Eljees вне собственных репозиториев.
 author: Eljees
-updated: "2026-12-16"
-period_start: "2025-12-16"
-period_end: "2026-12-16"
+updated: "2026-12-21"
+period_start: "2025-12-21"
+period_end: "2026-12-21"
 counts:
-  merged: 146          # принятых pull request в чужие проекты
-  merged_12_months: 146
-  open: 107           # открытых, ожидают решения мейнтейнеров
-  closed_unmerged: 45 # закрытых без принятия
-  total: 298
-  projects_with_merged: 68   # проектов, куда приняли хотя бы один PR
-  repos_touched: 134         # всего затронутых репозиториев
+  merged: 157          # принятых pull request в чужие проекты
+  merged_12_months: 157
+  open: 184           # открытых, ожидают решения мейнтейнеров
+  closed_unmerged: 46 # закрытых без принятия
+  total: 387
+  projects_with_merged: 77   # проектов, куда приняли хотя бы один PR
+  repos_touched: 201         # всего затронутых репозиториев
 query:
   merged: "is:pr author:Eljees -user:Eljees is:public is:merged"
   open: "is:pr author:Eljees -user:Eljees is:public is:open"
-  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-12-16..2026-12-16"
+  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-12-21..2026-12-21"
   closed_unmerged: "is:pr author:Eljees -user:Eljees is:public is:closed is:unmerged"
 # Коммиты в публичных репозиториях и пуши в публичные репозитории Eljees за 12 месяцев.
 activity:
-  as_of_utc: "2026-12-16T11:52:36Z"
-  commit_contributions: 276
-  commit_repositories: 70
-  pushes: 458
-  force_pushes: 96
-  push_repositories: 98
-  public_repositories_checked: 154
+  as_of_utc: "2026-12-21T08:41:20Z"
+  commit_contributions: 320
+  commit_repositories: 79
+  pushes: 511
+  force_pushes: 97
+  push_repositories: 104
+  public_repositories_checked: 222
 projects_with_merged:
   - 2dust/v2rayNG
   - aboutcode-org/scancode-toolkit
@@ -34,6 +34,7 @@ projects_with_merged:
   - anchore/grype-db
   - anchore/syft
   - apache/nullaway
+  - Aws-Abdulsattar/Linkguard
   - Bachmann1234/diff_cover
   - codespell-project/codespell
   - coveragepy/coveragepy
@@ -44,12 +45,15 @@ projects_with_merged:
   - dependency-check/DependencyCheck
   - detekt/detekt
   - editorconfig-checker/editorconfig-checker
+  - EwertonLealBR/toolturn-check
   - gcovr/gcovr
   - hadolint/language-docker
   - igorshubovych/markdownlint-cli
   - in-toto/go-witness
   - interlynk-io/sbomasm
   - interlynk-io/sbomqs
+  - jeeem/chunk-reload
+  - karthik1219/flakyguard
   - kisielk/errcheck
   - koalaman/shellcheck
   - kubescape/kubescape
@@ -65,6 +69,7 @@ projects_with_merged:
   - ossf/cve-bin-tool
   - plasma-umass/slipcover
   - pmd/pmd
+  - prateekkumbar4546/rattle-experiments
   - presidentbeef/brakeman
   - prospector-dev/prospector
   - prospector-dev/requirements-detector
@@ -88,9 +93,13 @@ projects_with_merged:
   - stackrox/kube-linter
   - taiki-e/cargo-llvm-cov
   - terryyin/lizard
+  - uhfra/PDF2Study
   - vale-cli/vale
   - vimeo/psalm
   - vladopajic/go-test-coverage
+  - Wareeday/ShapeLens
+  - Wareeday/Verity-LLM-Verification
+  - wzohny/geo-ready-lint
   - XTLS/Xray-core
   - yoheimuta/protolint
   - zegl/kube-score

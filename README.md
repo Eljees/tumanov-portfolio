@@ -9,7 +9,7 @@ Registry of publications, talks and conference submissions.
 
 ## Где ещё
 
-- Сайт-портфолио — **https://eljees.github.io** (исходник: [eljees.github.io](https://github.com/Eljees/eljees.github.io))
+- Сайт-портфолио — **https://eljees.github.io** · [中文](https://eljees.github.io/?lang=zh) (исходник: [eljees.github.io](https://github.com/Eljees/eljees.github.io))
 - Google Scholar — **https://scholar.google.com/citations?user=iH0LwcAAAAAJ**
 - LinkedIn — https://www.linkedin.com/in/yury-tumanov-bb55b531/
 - [Telegram · @psychodrake](https://t.me/psychodrake) · [WeChat · el'Aria (QR)](https://eljees.github.io/assets/contacts/wechat.png) · WeChat ID `wxid_r58tngr3n41322`
