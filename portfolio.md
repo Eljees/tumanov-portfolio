@@ -106,7 +106,7 @@
 
 *Presented in person at MEPhI in Moscow on 3 December 2026. A local language model extracts evidence from source code. A program verifies that evidence and applies a decision rule. Unresolved SAST alerts go to a specialist.*
 
-[Видео на YouTube](https://www.youtube.com/watch?v=_ccl3NrUb_Q) · [Кадры и ИИ-иллюстрации](https://eljees.github.io/#kib-2026-mephi-gallery) · [Фотографии сборника](https://eljees.github.io/#kib-2026-books) · [Программа секции](https://kib.mephi.ru/assets/program/pr2026napr4.pdf) · [Тезисы](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17)
+[Видео на YouTube](https://www.youtube.com/watch?v=_ccl3NrUb_Q) · [Кадры и ИИ-иллюстрации](https://eljees.github.io/#kib-2026-mephi-gallery) · [Фотографии сборника](https://eljees.github.io/#kib-2026-books) · [Программа секции](https://kib.mephi.ru/assets/program/pr2026napr4.pdf) · [Тезисы](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17) · [Пост в LinkedIn](https://www.linkedin.com/posts/yury-tumanov-bb55b531_appsec-codereview-share-7539064525514387456-9R_e/)
 
 **[День «Ростелекома» в ПГУТИ](https://eljees.github.io/#rostelecom-pguti-2026)**, 24 ноября 2026, Самара — **«ИИ в ИБ: всё есть яд и всё есть лекарство»** / *AI in information security: everything is poison, everything is medicine*. В завершение образовательного трека Юрий Туманов показал, как ZeroFalse проверяет выводы локальной модели по коду. В эксперименте удалось автоматически разобрать 55,5 % из 2 546 предупреждений статического анализатора.
 
