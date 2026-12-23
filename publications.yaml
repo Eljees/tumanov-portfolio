@@ -14,14 +14,21 @@
 
 - id: ccci-2026
   year: 2026
-  status: in_press
-  venue_en: "2026 IEEE International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI 2026)"
+  status: published
+  venue_en: "2026 International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI)"
   title_en: "Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline"
-  authors: [Yury Tumanov]
+  authors: [Yury M. Tumanov]
+  publisher: IEEE
+  location: "Shanghai, China"
+  conference_dates: "2026-10-16/2026-10-18"
+  pages: "1–7"
+  doi: "10.1109/CCCI70434.2026.11835201"
+  url: https://doi.org/10.1109/CCCI70434.2026.11835201
+  url_ieee_xplore: https://ieeexplore.ieee.org/document/11835201
+  date_added_to_ieee_xplore: "2026-12-22"
   paper_id: "1571283070"
   presentation_date: "2026-10-17"
   url_programme: https://ccci.udg.edu/CCCI2026_program_brochure_v2.pdf#page=16
-  note_ru: "Доклад состоялся. Публикация сборника и DOI пока не подтверждены; по письму организаторов от 29 октября ожидаются примерно через четыре недели после конференции."
 
 - id: vkb-2026-4
   year: 2026

@@ -13,7 +13,8 @@
   presentation_date: "2026-10-17"
   presentation_status: delivered
   presentation_format: online
-  note_ru: "Доклад по видеосвязи из Шанхая состоялся 17 октября, Cybersecurity 1; сертификат онлайн-участия опубликован. Сборник и DOI ожидаются; статус уточнён 30.10.2026."
+  note_ru: "Доклад по видеосвязи из Шанхая состоялся 17 октября в секции Cybersecurity 1. Сертификат онлайн-участия опубликован. Статья появилась в IEEE Xplore 22 декабря 2026 года."
+  url: https://doi.org/10.1109/CCCI70434.2026.11835201
   certificate: https://eljees.github.io/assets/certificates/ccci-2026-attendance-tumanov.pdf
 
 - id: iccc-2026

@@ -1,7 +1,7 @@
 # Юрий Туманов — публикации и выступления
 ## Yuriy Tumanov — Publications and Talks
 
-Актуально на 21.12.2026 · As of 2026-12-21
+Актуально на 23.12.2026 · As of 2026-12-23
 
 ---
 
@@ -117,7 +117,7 @@
 **IEEE CCCI 2026**, 17 октября 2026, Шанхай, Китай — *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline*. Доклад по видеосвязи из Шанхая, секция **Cybersecurity 1** (14:45–16:00 по времени Китая). Конференция: 16–18 октября; полное название — International Conference on Communications, Computing, Cybersecurity, and Informatics.
 Сертификат онлайн-участия: https://eljees.github.io/assets/certificates/ccci-2026-attendance-tumanov.pdf · Программа, с. 16: https://ccci.udg.edu/CCCI2026_program_brochure_v2.pdf#page=16 · Материалы: https://eljees.github.io/#ccci-2026
 
-*Presented by video link from Shanghai on 17 October 2026, Cybersecurity 1. Certificate of online attendance issued by IEEE CCCI 2026. Proceedings publication and DOI are pending.*
+*Presented by video link from Shanghai on 17 October 2026, Cybersecurity 1. Certificate of online attendance issued by IEEE CCCI 2026. [Conference paper](https://doi.org/10.1109/CCCI70434.2026.11835201) added to IEEE Xplore on 22 December 2026.*
 
 **ISCRA Talks 2026** (19 сентября 2026, Конгресс-холл МГТУ им. Н. Э. Баумана, Москва), зал «Квант», 16:45–17:30 — **«Не все дефекты одинаковы: как структура SAST-находки ломает LLM-триаж»** / *Not all defects are alike: how the structure of a SAST finding breaks LLM triage*. Срабатывания SAST делятся на два типа по форме доказательства: **property** — нарушение факта в одной точке кода (например, пароль в исходнике), **trace** — путь данных от источника ко входу опасной операции. Эксперимент на 38 классах дефектов: один универсальный вопрос «покажи путь атаки» похоронил 140 из 363 реальных уязвимостей — «похоронил» значит закрыл реальную уязвимость как ложное срабатывание. В докладе — роутер (маршрутизатор) по структуре доказательства, семь подтипов property-сработок P0–P6, evidence-gate (правило «перечисли факты до вердикта») и экзамен против 2 546 решений людей.
 Программа конференции: https://iscra-talks.ru/#tracks · Презентация: https://eljees.github.io/slides/Tumanov_ZeroFalse_ISCRA_2026.pdf · [Фотографии выступления](https://eljees.github.io/#talk-photos) · фото @romanpnn
@@ -175,6 +175,8 @@
 ## Публикации · Publications
 
 ### 2026
+
+**[Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline](https://ieeexplore.ieee.org/document/11835201)** — Y. M. Tumanov // 2026 International Conference on Communications, Computing, Cybersecurity, and Informatics (CCCI), Shanghai, China, 16–18 October 2026. IEEE, pp. 1–7. DOI [10.1109/CCCI70434.2026.11835201](https://doi.org/10.1109/CCCI70434.2026.11835201).
 
 **[«Метод доказательного триажа предупреждений статического анализа на основе проверки свойств и инвариантов безопасности с использованием локальных языковых моделей»](https://eljees.github.io/#kib-2026-paper)** — Туманов Ю. М. // Кибернетика и информационная безопасность (КИБ-2026). Сборник научных трудов в 3 т. М. — НИЯУ МИФИ, 2026. Т. 2. С. 16–17. ISBN 978-5-7262-3309-3 (т. 2). [Тезисы в сборнике МИФИ (PDF)](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17).
 
@@ -242,7 +244,7 @@
 
 ## Заявки и подачи 2026 · Submission pipeline 2026
 
-Базовый срез заявок — 8 сентября 2026 года. Данные CCCI 2026 обновлены 30 октября, данные ICCC 2026 и КИБ-2026 сверены 16 декабря 2026 года.
+Базовый срез заявок — 8 сентября 2026 года. Данные ICCC 2026 и КИБ-2026 сверены 16 декабря, данные CCCI 2026 обновлены 23 декабря 2026 года.
 
 ### Принято
 
@@ -250,7 +252,7 @@
 |---|---|---|
 | **IEEE ICCC 2026**, Чэнду, 11–14.12.2026 | *Evidence-Anchored LLM Triage for Static Application Security Testing in CI/CD Pipelines* (IC012) | Принято. [Очный доклад состоялся 12 декабря](https://eljees.github.io/#iccc-2026) |
 | **КИБ-2026**, НИЯУ МИФИ, Москва, 2–3.12.2026 | «Метод доказательного триажа предупреждений статического анализа на основе проверки свойств и инвариантов безопасности с использованием локальных языковых моделей» | [Очный доклад состоялся 3 декабря](https://eljees.github.io/#kib-2026-mephi). [Тезисы опубликованы](https://kib.mephi.ru/assets/program/Trudy_KIB-2026_tom2.pdf#page=17) |
-| **CCCI 2026** | *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline* (EDAS #1571283070) | **Принято 4 сентября 2026; доклад состоялся 17 октября по видеосвязи из Шанхая.** Сертификат участия опубликован; сборник и DOI ожидаются |
+| **CCCI 2026** | *Evidence-Gated SAST Triage with Small Local LLMs: A ZeroFalse-Inspired Precision-First Pipeline* (EDAS #1571283070) | **Принято 4 сентября 2026 года. Доклад состоялся 17 октября по видеосвязи из Шанхая.** Сертификат участия опубликован. 22 декабря [статья появилась в IEEE Xplore](https://doi.org/10.1109/CCCI70434.2026.11835201) |
 | **OFFZONE 2026**, трек AppSec.Zone | «ZeroFalse для SAST: локальные LLM, evidence-gate и triage без галлюцинаций» | **Принято 14 июля 2026**, доклад состоялся 20–21 августа |
 
 ### На рассмотрении
