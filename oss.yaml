@@ -1,76 +1,119 @@
 # Вклад в открытый код. Источник и методика: https://github.com/Eljees/eljees.github.io#github-activity
 # counts: только публичные PR автора Eljees вне собственных репозиториев.
 author: Eljees
-updated: "2026-12-21"
-period_start: "2025-12-21"
-period_end: "2026-12-21"
+updated: "2026-12-23"
+period_start: "2025-12-23"
+period_end: "2026-12-23"
 counts:
-  merged: 157          # принятых pull request в чужие проекты
-  merged_12_months: 157
-  open: 184           # открытых, ожидают решения мейнтейнеров
-  closed_unmerged: 46 # закрытых без принятия
-  total: 387
-  projects_with_merged: 77   # проектов, куда приняли хотя бы один PR
-  repos_touched: 201         # всего затронутых репозиториев
+  merged: 247          # принятых pull request в чужие проекты
+  merged_12_months: 247
+  open: 388           # открытых, ожидают решения мейнтейнеров
+  closed_unmerged: 50 # закрытых без принятия
+  total: 685
+  projects_with_merged: 146   # проектов, куда приняли хотя бы один PR
+  repos_touched: 449         # всего затронутых репозиториев
 query:
   merged: "is:pr author:Eljees -user:Eljees is:public is:merged"
   open: "is:pr author:Eljees -user:Eljees is:public is:open"
-  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-12-21..2026-12-21"
+  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-12-23..2026-12-23"
   closed_unmerged: "is:pr author:Eljees -user:Eljees is:public is:closed is:unmerged"
 # Коммиты в публичных репозиториях и пуши в публичные репозитории Eljees за 12 месяцев.
 activity:
-  as_of_utc: "2026-12-21T08:41:20Z"
-  commit_contributions: 320
-  commit_repositories: 79
-  pushes: 511
+  as_of_utc: "2026-12-23T13:28:51Z"
+  commit_contributions: 422
+  commit_repositories: 148
+  pushes: 533
   force_pushes: 97
-  push_repositories: 104
-  public_repositories_checked: 222
+  push_repositories: 117
+  public_repositories_checked: 472
 projects_with_merged:
   - 2dust/v2rayNG
+  - 6afe/arabic-text-kit
   - aboutcode-org/scancode-toolkit
+  - Akhilappu1527/cinematic-poster-video-editing
+  - Akhilappu1527/poster-design-templates
   - anchore/grant
   - anchore/grype
   - anchore/grype-db
   - anchore/syft
   - apache/nullaway
+  - AryanPatelx/free-model-aggregator
+  - Askmahan2006/OC-TerminalConnector
+  - Atul-Koundal/FlowChan
   - Aws-Abdulsattar/Linkguard
   - Bachmann1234/diff_cover
+  - BRichardy/edward-tufte-charts
+  - Capacitator/gitsos
+  - clean09/playlist-mixer-spotify
+  - cmh-germany/WikipediaInfoboxConsistencyChecker
   - codespell-project/codespell
   - coveragepy/coveragepy
   - coverlet-coverage/coverlet
+  - csa7mdm/langextract-core
+  - csa7mdm/rust-dev-mcp
   - CycloneDX/cyclonedx-dotnet
   - CycloneDX/cyclonedx-gomod
+  - daneb/inflectrs
+  - Dark-atoms/mumax3-spinwave-tools
+  - Deep-Insight-Labs/seldon-runtime
   - DefectDojo/django-DefectDojo
   - dependency-check/DependencyCheck
   - detekt/detekt
+  - dong1729/opencommerce-ai
   - editorconfig-checker/editorconfig-checker
+  - EwertonLealBR/sse-shatter
   - EwertonLealBR/toolturn-check
+  - gamail767yo-a11y/git-disk-detective
+  - gamail767yo-a11y/rulediff
+  - gamail767yo-a11y/skill-pair-ledger
   - gcovr/gcovr
+  - get-skipper/doctor
+  - GeunwooH/webxl-checksum
+  - google/osv-scalibr
   - hadolint/language-docker
+  - harun-rehman/quote-minor
+  - harun-rehman/solid-takeoff
+  - henrivalle/slice-admission-bench
+  - hhatto/autopep8
   - igorshubovych/markdownlint-cli
   - in-toto/go-witness
   - interlynk-io/sbomasm
   - interlynk-io/sbomqs
+  - itsatony/go-exons
   - jeeem/chunk-reload
+  - jeeem/module-script-html
   - karthik1219/flakyguard
   - kisielk/errcheck
+  - klakhotia96/india-compliance-calendar
   - koalaman/shellcheck
+  - KobeBrandt/web-files
   - kubescape/kubescape
+  - LF3551/awesome-wireguard
+  - mchittineni/bengaluru-traffic
+  - metraflaxtech-png/branchweft
+  - MikeiasYuri/app-router-audit
   - mintoolkit/mint
   - MobSF/Mobile-Security-Framework-MobSF
   - mozilla/grcov
+  - Navigator000/shone
   - nbQA-dev/nbQA
+  - NeuroKai/music-catalog-guard
+  - nurunnobejisan/lambda-afterwork
   - open-policy-agent/conftest
   - OpenSCAP/openscap
   - openvex/go-vex
+  - OpenVoiceOS/quebra_frases
   - oras-project/oras-go
   - ossf/allstar
   - ossf/cve-bin-tool
+  - Paradox2102/frc-vision-scorer
   - plasma-umass/slipcover
   - pmd/pmd
+  - prateekkumbar4546/ai-host-reels
+  - prateekkumbar4546/delivery-time-quantiles
   - prateekkumbar4546/rattle-experiments
   - presidentbeef/brakeman
+  - ProjectMorrow/facet-ui
   - prospector-dev/prospector
   - prospector-dev/requirements-detector
   - PyCQA/docformatter
@@ -78,21 +121,32 @@ projects_with_merged:
   - PyCQA/isort
   - pylint-dev/astroid
   - pylint-dev/pylint
+  - retgere5/emberdb
   - reviewdog/reviewdog
   - revive-lint/revive
   - rubocop/rubocop
   - rustsec/rustsec
   - scoverage/scalac-scoverage-plugin
+  - seatrunk/tuna
+  - shayen71421/eia
+  - shnewto/ashpaper
+  - shyup2004-arch/sound-gate
   - sigstore/gitsign
   - sigstore/helm-charts
+  - siligam/mipwright
   - SimonKagstrom/kcov
+  - sirhc/awsvpn-cli
   - spdx/spdx-online-tools
   - spdx/tools-golang
   - spotbugs/spotbugs
   - sqlfluff/sqlfluff
   - stackrox/kube-linter
+  - study8677/architecture-copilot
+  - syedaamish11/ctxpack
   - taiki-e/cargo-llvm-cov
+  - Tbench-AI/relaybench
   - terryyin/lizard
+  - trishahingu/RepoReady
   - uhfra/PDF2Study
   - vale-cli/vale
   - vimeo/psalm
@@ -102,5 +156,20 @@ projects_with_merged:
   - wzohny/geo-ready-lint
   - XTLS/Xray-core
   - yoheimuta/protolint
+  - z00mggwp/bitrot-watch
+  - z00mggwp/csv-doctor
+  - z00mggwp/diskhog
+  - z00mggwp/fit-kb
+  - z00mggwp/fontgap
+  - z00mggwp/json-salvage
+  - z00mggwp/link-rot
+  - z00mggwp/photo-sorter
+  - z00mggwp/split-fair
+  - z00mggwp/sub-fix
+  - z00mggwp/sub-tracker
+  - z00mggwp/whatgrew
+  - z00mggwp/whowoke
   - zegl/kube-score
   - zmap/zdns
+  - zorroson2110/name-roundtrip
+  - zorroson2110/setdiff-workouts
