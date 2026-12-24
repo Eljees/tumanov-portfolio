@@ -110,7 +110,7 @@
 
 **[День «Ростелекома» в ПГУТИ](https://eljees.github.io/#rostelecom-pguti-2026)**, 24 ноября 2026, Самара — **«ИИ в ИБ: всё есть яд и всё есть лекарство»** / *AI in information security: everything is poison, everything is medicine*. В завершение образовательного трека Юрий Туманов показал, как ZeroFalse проверяет выводы локальной модели по коду. В эксперименте удалось автоматически разобрать 55,5 % из 2 546 предупреждений статического анализатора.
 
-[Полная запись на YouTube](https://www.youtube.com/watch?v=VQJUQZAnpt8) · [Слайды (PDF)](https://eljees.github.io/slides/Tumanov_AI_IB_PGUTI_2026.pdf) · [Кадры и ИИ-иллюстрации](https://eljees.github.io/#rostelecom-pguti-2026-gallery)
+[Полная запись на YouTube](https://www.youtube.com/watch?v=VQJUQZAnpt8) · [Слайды (PDF)](https://eljees.github.io/slides/Tumanov_AI_IB_PGUTI_2026.pdf) · [Кадры и ИИ-иллюстрации](https://eljees.github.io/#rostelecom-pguti-2026-gallery) · [Пост в LinkedIn](https://www.linkedin.com/posts/yury-tumanov-bb55b531_appsec-localllms-share-7539064595915874304-iuVH/)
 
 [Ролик «Ростелекома» (17 с)](https://t.me/rostelecom_molodezh/947) · [Фото сцены, стоп-кадры (00:06 и 00:12) и две ИИ-иллюстрации по ним в стиле киберпанк](https://eljees.github.io/#pguti-2026-rostelecom) · [Оригинал фото ПГУТИ](https://disk.yandex.ru/d/JlTYLB4WYQVu4Q/IMG_8456.JPG) · [Публикация «Ростелекома» о докладе Юрия Туманова](https://t.me/rostelecom_molodezh/948) · [Итоги мероприятия](https://www.company.rt.ru/press/REGIONALNEWS/d480654/)
 
