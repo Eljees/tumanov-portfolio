@@ -37,6 +37,8 @@
   venue_ru: "«Вопросы кибербезопасности», 2026, № 4 (74), с. 64–70 (ВАК, РИНЦ)"
   venue_en: "Voprosy kiberbezopasnosti (Cybersecurity Issues), 2026, No. 4 (74), pp. 64–70"
   title_ru: "Искусственный интеллект в арсенале нарушителя: анализ новых вызовов информационной безопасности"
+  title_en: "Artificial Intelligence in the Arsenal of an Intruder: Analysis of New Challenges to Information Security"
+  url_issue_en: "https://cyberrus.info/%E2%84%96-4-74/?lang=en"
   authors: [Коркин И. Ю., Туманов Ю. М., Докучаева О. Н.]
   doi: "10.21681/2311-3456-2026-4-64-70"
   url_issue: "https://cyberrus.info/№-4-74/"
@@ -52,6 +54,7 @@
   authors: [Igor Korkin, Yuriy Tumanov, Oksana Dokuchaeva]
   pages: "26–39"
   issue_theme_en: "AI in Forensics: The Age of Autonomy"
+  url_issue: https://eforensicsmag.com/download/ai-in-forensics-the-age-of-autonomy-2/
   note_ru: "Как генеративный ИИ меняет экономику киберпреступности и какую поверхность атаки создают LLM-приложения: prompt injection, отравление данных для retrieval, раскрытие чувствительной информации, небезопасная обработка вывода, избыточные полномочия агента и злоупотребление доверенным ИИ-ассистентом через скомпрометированную сессию пользователя. Риски переведены в оборонительный процесс: авторизованное тестирование, сбор доказательств, инженерные исправления; опора на MITRE ATLAS и OWASP LLM Top 10."
   keywords_en: [AI security, LLM security, AI agents, trusted AI assistant abuse, AI-mediated data exfiltration, prompt injection, data poisoning, deepfakes, AppSec, threat modeling, defensive testing, MITRE ATLAS, OWASP LLM Top 10]
 
