@@ -43,9 +43,9 @@
 ## Открытый код · Open source
 
 <!-- OSS-STATS -->
-За 12 месяцев (2025-12-28 — 2026-12-28) в сторонние проекты принято **294 PR**. За тот же период GitHub учёл **485 коммитов** в публичных репозиториях. В публичных репозиториях Eljees, включая форки, зафиксировано **564 пушей**.
+С момента создания аккаунта GitHub учёл **548 коммитов** в публичных репозиториях. В доступной истории публичных репозиториев Eljees, включая форки, найдено **574 пушей**.
 
-На **28.12.2026** всего отправлено **758** публичных PR в сторонние репозитории. Принято **294**, открыто **405**, закрыто без слияния **59**. Хотя бы один PR принят в **181** из **503** репозиториев.
+На **28.12.2026** всего отправлено **760** публичных PR в сторонние репозитории. Принято **294**, открыто **406**, закрыто без слияния **60**. Хотя бы один PR принят в **181** из **505** репозиториев.
 <!-- /OSS-STATS -->
 
 Патчи в инструменты статического анализа, SBOM-утилиты и сканеры безопасности: pylint, astroid, rubocop, PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, isort, docformatter, flake8-bugbear, prospector, codespell, syft, grype, grype-db, scancode-toolkit, cve-bin-tool, DependencyCheck, kubescape, MobSF, OpenSCAP, conftest, sbomqs, sbomasm, cyclonedx-gomod, gcovr, kcov, slipcover, cargo-llvm-cov, go-test-coverage, diff_cover, scalac-scoverage-plugin, lizard, vale, markdownlint-cli, editorconfig-checker, language-docker, requirements-detector.
