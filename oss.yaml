@@ -1,31 +1,31 @@
 # Вклад в открытый код. Источник и методика: https://github.com/Eljees/eljees.github.io#github-activity
 # counts: только публичные PR автора Eljees вне собственных репозиториев.
 author: Eljees
-updated: "2026-12-26"
-period_start: "2025-12-26"
-period_end: "2026-12-26"
+updated: "2026-12-28"
+period_start: "2025-12-28"
+period_end: "2026-12-28"
 counts:
-  merged: 267          # принятых pull request в чужие проекты
-  merged_12_months: 267
-  open: 361           # открытых, ожидают решения мейнтейнеров
-  closed_unmerged: 56 # закрытых без принятия
-  total: 684
-  projects_with_merged: 160   # проектов, куда приняли хотя бы один PR
-  repos_touched: 447         # всего затронутых репозиториев
+  merged: 294          # принятых pull request в чужие проекты
+  merged_12_months: 294
+  open: 405           # открытых, ожидают решения мейнтейнеров
+  closed_unmerged: 59 # закрытых без принятия
+  total: 758
+  projects_with_merged: 181   # проектов, куда приняли хотя бы один PR
+  repos_touched: 503         # всего затронутых репозиториев
 query:
   merged: "is:pr author:Eljees -user:Eljees is:public is:merged"
   open: "is:pr author:Eljees -user:Eljees is:public is:open"
-  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-12-26..2026-12-26"
+  merged_12_months: "is:pr author:Eljees -user:Eljees is:public is:merged merged:2025-12-28..2026-12-28"
   closed_unmerged: "is:pr author:Eljees -user:Eljees is:public is:closed is:unmerged"
 # Коммиты в публичных репозиториях и пуши в публичные репозитории Eljees за 12 месяцев.
 activity:
-  as_of_utc: "2026-12-26T11:07:30Z"
-  commit_contributions: 449
-  commit_repositories: 162
-  pushes: 544
+  as_of_utc: "2026-12-28T07:05:00Z"
+  commit_contributions: 485
+  commit_repositories: 183
+  pushes: 564
   force_pushes: 97
-  push_repositories: 122
-  public_repositories_checked: 473
+  push_repositories: 132
+  public_repositories_checked: 532
 projects_with_merged:
   - 0zzone/readme-vet
   - 2dust/v2rayNG
@@ -58,6 +58,7 @@ projects_with_merged:
   - csa7mdm/rust-dev-mcp
   - CycloneDX/cyclonedx-dotnet
   - CycloneDX/cyclonedx-gomod
+  - Daku-Seikatsu/evercore-sim
   - daneb/inflectrs
   - Dark-atoms/mumax3-spinwave-tools
   - Deep-Insight-Labs/seldon-runtime
@@ -66,6 +67,7 @@ projects_with_merged:
   - detekt/detekt
   - dong1729/opencommerce-ai
   - editorconfig-checker/editorconfig-checker
+  - EftikharAzim/youtube-to-skill
   - EwertonLealBR/sse-shatter
   - EwertonLealBR/toolturn-check
   - gamail767yo-a11y/git-disk-detective
@@ -88,6 +90,16 @@ projects_with_merged:
   - itsatony/go-exons
   - jeeem/chunk-reload
   - jeeem/module-script-html
+  - jesusborobia3/capacitor9-check
+  - jesusborobia3/fastify6-check
+  - jesusborobia3/hono5-check
+  - jesusborobia3/leaflet2-check
+  - jesusborobia3/logseq2-plugins
+  - jesusborobia3/n8n3-community-nodes
+  - jesusborobia3/octoprint2-plugins
+  - jesusborobia3/polars2-check
+  - jesusborobia3/stylelint18-check
+  - jesusborobia3/videojs10-check
   - karthik1219/flakyguard
   - kisielk/errcheck
   - klakhotia96/india-compliance-calendar
@@ -96,12 +108,15 @@ projects_with_merged:
   - kubescape/kubescape
   - laaielichter/HalluciForge
   - LF3551/awesome-wireguard
+  - MarblemanPrime/vpn-switcher
   - mchittineni/bengaluru-traffic
+  - mcriley821/simplemock
   - metraflaxtech-png/branchweft
   - MikeiasYuri/app-router-audit
   - mintoolkit/mint
   - MobSF/Mobile-Security-Framework-MobSF
   - mozilla/grcov
+  - mustafaelrasheid/unisshi
   - Navigator000/shone
   - nbQA-dev/nbQA
   - NeuroKai/music-catalog-guard
@@ -126,6 +141,7 @@ projects_with_merged:
   - prospector-dev/requirements-detector
   - ProstoAndriuha/safechunk
   - ProstoAndriuha/whyslow
+  - puddi-lang/puddi
   - PyCQA/docformatter
   - PyCQA/flake8-bugbear
   - PyCQA/isort
@@ -142,6 +158,7 @@ projects_with_merged:
   - shayen71421/eia
   - shnewto/ashpaper
   - shyup2004-arch/sound-gate
+  - SickleFire/gl-compute
   - sigstore/gitsign
   - sigstore/helm-charts
   - siligam/mipwright
@@ -158,6 +175,7 @@ projects_with_merged:
   - taiki-e/cargo-llvm-cov
   - Tbench-AI/relaybench
   - terryyin/lizard
+  - thorwhalen/codrill
   - trishahingu/RepoReady
   - uhfra/PDF2Study
   - vale-cli/vale
@@ -167,7 +185,9 @@ projects_with_merged:
   - Wareeday/Verity-LLM-Verification
   - Wareeday/whyerror
   - wzohny/geo-ready-lint
+  - XTLS/libXray
   - XTLS/Xray-core
+  - XTLS/Xray-install
   - yoheimuta/protolint
   - yuezhengb/statement-synth
   - z00mggwp/bitrot-watch
@@ -184,6 +204,7 @@ projects_with_merged:
   - z00mggwp/whatgrew
   - z00mggwp/whowoke
   - zegl/kube-score
+  - zeyadelshreef99/savegame
   - zmap/zdns
   - zorroson2110/name-roundtrip
   - zorroson2110/setdiff-workouts

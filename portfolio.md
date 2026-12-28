@@ -1,7 +1,7 @@
 # Юрий Туманов — публикации и выступления
 ## Yuriy Tumanov — Publications and Talks
 
-Актуально на 26.12.2026 · As of 2026-12-26
+Актуально на 28.12.2026 · As of 2026-12-28
 
 ---
 
@@ -43,9 +43,9 @@
 ## Открытый код · Open source
 
 <!-- OSS-STATS -->
-За 12 месяцев (2025-12-26 — 2026-12-26) в сторонние проекты принято **267 PR**. За тот же период GitHub учёл **449 коммитов** в публичных репозиториях. В публичных репозиториях Eljees, включая форки, зафиксировано **544 пушей**.
+За 12 месяцев (2025-12-28 — 2026-12-28) в сторонние проекты принято **294 PR**. За тот же период GitHub учёл **485 коммитов** в публичных репозиториях. В публичных репозиториях Eljees, включая форки, зафиксировано **564 пушей**.
 
-На **26.12.2026** всего отправлено **684** публичных PR в сторонние репозитории. Принято **267**, открыто **361**, закрыто без слияния **56**. Хотя бы один PR принят в **160** из **447** репозиториев.
+На **28.12.2026** всего отправлено **758** публичных PR в сторонние репозитории. Принято **294**, открыто **405**, закрыто без слияния **59**. Хотя бы один PR принят в **181** из **503** репозиториев.
 <!-- /OSS-STATS -->
 
 Патчи в инструменты статического анализа, SBOM-утилиты и сканеры безопасности: pylint, astroid, rubocop, PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, isort, docformatter, flake8-bugbear, prospector, codespell, syft, grype, grype-db, scancode-toolkit, cve-bin-tool, DependencyCheck, kubescape, MobSF, OpenSCAP, conftest, sbomqs, sbomasm, cyclonedx-gomod, gcovr, kcov, slipcover, cargo-llvm-cov, go-test-coverage, diff_cover, scalac-scoverage-plugin, lizard, vale, markdownlint-cli, editorconfig-checker, language-docker, requirements-detector.
