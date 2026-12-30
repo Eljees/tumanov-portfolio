@@ -1,7 +1,7 @@
 # Юрий Туманов — публикации и выступления
 ## Yuriy Tumanov — Publications and Talks
 
-Актуально на 28.12.2026 · As of 2026-12-28
+Актуально на 30.12.2026 · As of 2026-12-30
 
 ---
 
@@ -43,9 +43,9 @@
 ## Открытый код · Open source
 
 <!-- OSS-STATS -->
-С момента создания аккаунта GitHub учёл **548 коммитов** в публичных репозиториях. В доступной истории публичных репозиториев Eljees, включая форки, найдено **574 пушей**.
+Число коммитов в публичных репозиториях, учтённых GitHub с момента создания аккаунта, — **602**. Число пушей в доступной истории публичных репозиториев Eljees, включая форки, — **594**.
 
-На **28.12.2026** всего отправлено **760** публичных PR в сторонние репозитории. Принято **294**, открыто **406**, закрыто без слияния **60**. Хотя бы один PR принят в **181** из **505** репозиториев.
+На **30.12.2026** всего отправлено **1009** публичных PR в сторонние репозитории. Принято **335**, открыто **610**, закрыто без слияния **64**. Хотя бы один PR принят в **215** из **753** репозиториев.
 <!-- /OSS-STATS -->
 
 Патчи в инструменты статического анализа, SBOM-утилиты и сканеры безопасности: pylint, astroid, rubocop, PMD, SpotBugs, detekt, revive, NullAway, sqlfluff, isort, docformatter, flake8-bugbear, prospector, codespell, syft, grype, grype-db, scancode-toolkit, cve-bin-tool, DependencyCheck, kubescape, MobSF, OpenSCAP, conftest, sbomqs, sbomasm, cyclonedx-gomod, gcovr, kcov, slipcover, cargo-llvm-cov, go-test-coverage, diff_cover, scalac-scoverage-plugin, lizard, vale, markdownlint-cli, editorconfig-checker, language-docker, requirements-detector.

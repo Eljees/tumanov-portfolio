@@ -1,58 +1,74 @@
 # Вклад в открытый код. Источник и методика: https://github.com/Eljees/eljees.github.io#github-activity
 # counts: только публичные PR автора Eljees вне собственных репозиториев.
 author: Eljees
-updated: "2026-12-28"
+updated: "2026-12-30"
 period_start: "2019-11-06"
-period_end: "2026-12-28"
+period_end: "2026-12-30"
 counts:
-  merged: 294          # принятых pull request в чужие проекты
-  open: 406           # открытых, ожидают решения мейнтейнеров
-  closed_unmerged: 60 # закрытых без принятия
-  total: 760
-  projects_with_merged: 181   # проектов, куда приняли хотя бы один PR
-  repos_touched: 505         # всего затронутых репозиториев
+  merged: 335          # принятых pull request в чужие проекты
+  open: 610           # открытых, ожидают решения мейнтейнеров
+  closed_unmerged: 64 # закрытых без принятия
+  total: 1009
+  projects_with_merged: 215   # проектов, куда приняли хотя бы один PR
+  repos_touched: 753         # всего затронутых репозиториев
 query:
   merged: "is:pr author:Eljees -user:Eljees is:public is:merged"
   open: "is:pr author:Eljees -user:Eljees is:public is:open"
   closed_unmerged: "is:pr author:Eljees -user:Eljees is:public is:closed is:unmerged"
 # Коммиты за всё время и пуши, найденные в доступной истории публичных репозиториев Eljees.
 activity:
-  as_of_utc: "2026-12-28T08:24:05Z"
+  as_of_utc: "2026-12-30T06:59:44Z"
   account_created_at: "2019-11-06T08:35:03Z"
-  commit_contributions: 548
-  commit_repositories: 185
-  pushes: 574
+  commit_contributions: 602
+  commit_repositories: 220
+  pushes: 594
   force_pushes: 97
-  push_repositories: 134
-  public_repositories_checked: 534
+  push_repositories: 141
+  public_repositories_checked: 782
   push_history_scope: "available_repository_activity_without_date_filter"
   earliest_recorded_push_at: "2024-10-11T22:53:01Z"
 projects_with_merged:
   - 0zzone/readme-vet
+  - 2dust/v2rayN
   - 2dust/v2rayNG
   - 6afe/arabic-text-kit
   - abhinav343/conservation-law-discovery
   - aboutcode-org/scancode-toolkit
+  - adjenk/cuaca
   - Akhilappu1527/cinematic-color-palettes
   - Akhilappu1527/cinematic-poster-video-editing
   - Akhilappu1527/poster-design-templates
   - Akhilappu1527/sfx-event-sheet-templates
+  - akincenk/cron-explain
+  - akincenk/equipment-log
+  - akincenk/receiving-check
   - anchore/grant
   - anchore/grype
   - anchore/grype-db
   - anchore/syft
+  - anjalisrgi/testtruth
   - apache/nullaway
+  - aponysus/recourse
+  - aprameyak/github-agent-skills
+  - aprameyak/llm-load-balancer
+  - apstndb/memebridge
+  - apstndb/spancodec
   - AryanPatelx/free-model-aggregator
   - Askmahan2006/OC-TerminalConnector
   - Atul-Koundal/FlowChan
+  - audivir/mystui
   - Aws-Abdulsattar/Linkguard
   - Bachmann1234/diff_cover
+  - BeamFoundry/rays
   - BRichardy/edward-tufte-charts
   - Capacitator/gitsos
   - Chris-Wolfgang/time-clock
+  - chuckwondo/true-wkt
+  - clach04/py-posix_tz
   - clean09/playlist-mixer-spotify
   - cmh-germany/WikipediaInfoboxConsistencyChecker
   - codespell-project/codespell
+  - coreymcdaniel/invoice-lint
   - coveragepy/coveragepy
   - coverlet-coverage/coverlet
   - csa7mdm/langextract-core
@@ -61,16 +77,20 @@ projects_with_merged:
   - CycloneDX/cyclonedx-gomod
   - Daku-Seikatsu/evercore-sim
   - daneb/inflectrs
+  - danielhamelberg/cq-advisor
   - Dark-atoms/mumax3-spinwave-tools
   - Deep-Insight-Labs/seldon-runtime
   - DefectDojo/django-DefectDojo
   - dependency-check/DependencyCheck
   - detekt/detekt
   - dong1729/opencommerce-ai
+  - draarivpatel-ui/jsoncage
   - editorconfig-checker/editorconfig-checker
   - EftikharAzim/youtube-to-skill
+  - egoisutolabs/cpsatgo
   - EwertonLealBR/sse-shatter
   - EwertonLealBR/toolturn-check
+  - flying-sheep/rust-rst
   - gamail767yo-a11y/git-disk-detective
   - gamail767yo-a11y/rulediff
   - gamail767yo-a11y/skill-pair-ledger
@@ -83,6 +103,7 @@ projects_with_merged:
   - harun-rehman/solid-takeoff
   - henrivalle/slice-admission-bench
   - hhatto/autopep8
+  - HorneroOS/org-template
   - idanlevi1/rtlify
   - igorshubovych/markdownlint-cli
   - in-toto/go-witness
@@ -91,6 +112,8 @@ projects_with_merged:
   - itsatony/go-exons
   - jeeem/chunk-reload
   - jeeem/module-script-html
+  - jesusborobia3/ads-sdk-sunset
+  - jesusborobia3/api-sunset-calendar
   - jesusborobia3/capacitor9-check
   - jesusborobia3/fastify6-check
   - jesusborobia3/hono5-check
@@ -101,14 +124,17 @@ projects_with_merged:
   - jesusborobia3/polars2-check
   - jesusborobia3/stylelint18-check
   - jesusborobia3/videojs10-check
+  - JordanCoin/docmap
   - karthik1219/flakyguard
   - kisielk/errcheck
   - klakhotia96/india-compliance-calendar
   - koalaman/shellcheck
   - KobeBrandt/web-files
   - kubescape/kubescape
+  - KytnaCode/luaconf
   - laaielichter/HalluciForge
   - LF3551/awesome-wireguard
+  - maikelwever/crossfiledialog
   - MarblemanPrime/vpn-switcher
   - mchittineni/bengaluru-traffic
   - mcriley821/simplemock
@@ -116,12 +142,16 @@ projects_with_merged:
   - MikeiasYuri/app-router-audit
   - mintoolkit/mint
   - MobSF/Mobile-Security-Framework-MobSF
+  - Mozilla-Ocho/tabstack-skill
   - mozilla/grcov
   - mustafaelrasheid/unisshi
+  - namnhcntt/ruleslint
   - Navigator000/shone
   - nbQA-dev/nbQA
+  - netbirdio/docs
   - NeuroKai/music-catalog-guard
   - nurunnobejisan/lambda-afterwork
+  - ondata/dcat-ap-it-generator
   - open-policy-agent/conftest
   - OpenSCAP/openscap
   - openvex/go-vex
@@ -152,13 +182,16 @@ projects_with_merged:
   - retgere5/emberdb
   - reviewdog/reviewdog
   - revive-lint/revive
+  - RhysU/droll
   - rubocop/rubocop
   - rustsec/rustsec
   - scoverage/scalac-scoverage-plugin
   - seatrunk/tuna
   - shayen71421/eia
   - shnewto/ashpaper
+  - shwetankg07/kbrgb
   - shyup2004-arch/sound-gate
+  - SickleFire/cix
   - SickleFire/gl-compute
   - sigstore/gitsign
   - sigstore/helm-charts
@@ -180,6 +213,7 @@ projects_with_merged:
   - trishahingu/RepoReady
   - uhfra/PDF2Study
   - vale-cli/vale
+  - Vikram-Pagadala/gemini-structured-output-check
   - vimeo/psalm
   - vladopajic/go-test-coverage
   - Wareeday/ShapeLens
