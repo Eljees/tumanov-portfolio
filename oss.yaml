@@ -1,30 +1,30 @@
 # Вклад в открытый код. Источник и методика: https://github.com/Eljees/eljees.github.io#github-activity
 # counts: только публичные PR автора Eljees вне собственных репозиториев.
 author: Eljees
-updated: "2026-12-30"
+updated: "2026-12-31"
 period_start: "2019-11-06"
-period_end: "2026-12-30"
+period_end: "2026-12-31"
 counts:
-  merged: 335          # принятых pull request в чужие проекты
-  open: 610           # открытых, ожидают решения мейнтейнеров
-  closed_unmerged: 64 # закрытых без принятия
-  total: 1009
-  projects_with_merged: 215   # проектов, куда приняли хотя бы один PR
-  repos_touched: 753         # всего затронутых репозиториев
+  merged: 371          # принятых pull request в чужие проекты
+  open: 770           # открытых, ожидают решения мейнтейнеров
+  closed_unmerged: 66 # закрытых без принятия
+  total: 1207
+  projects_with_merged: 249   # проектов, куда приняли хотя бы один PR
+  repos_touched: 950         # всего затронутых репозиториев
 query:
   merged: "is:pr author:Eljees -user:Eljees is:public is:merged"
   open: "is:pr author:Eljees -user:Eljees is:public is:open"
   closed_unmerged: "is:pr author:Eljees -user:Eljees is:public is:closed is:unmerged"
 # Коммиты за всё время и пуши, найденные в доступной истории публичных репозиториев Eljees.
 activity:
-  as_of_utc: "2026-12-30T06:59:44Z"
+  as_of_utc: "2026-12-31T09:12:31Z"
   account_created_at: "2019-11-06T08:35:03Z"
-  commit_contributions: 602
-  commit_repositories: 220
-  pushes: 594
+  commit_contributions: 644
+  commit_repositories: 254
+  pushes: 619
   force_pushes: 97
-  push_repositories: 141
-  public_repositories_checked: 782
+  push_repositories: 158
+  public_repositories_checked: 981
   push_history_scope: "available_repository_activity_without_date_filter"
   earliest_recorded_push_at: "2024-10-11T22:53:01Z"
 projects_with_merged:
