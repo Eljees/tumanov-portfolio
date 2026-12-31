@@ -103,6 +103,7 @@
     program: https://iscra-talks.ru/#tracks
     slides: https://eljees.github.io/slides/Tumanov_ZeroFalse_ISCRA_2026.pdf
     portfolio: https://eljees.github.io/#iscra-talks-2026
+    linkedin_post: https://www.linkedin.com/feed/update/urn:li:activity:7544311430481719296/
     gallery: https://eljees.github.io/#talk-photos
   materials: "Презентация (29 слайдов) и две фотографии выступления от @romanpnn опубликованы на сайте; локально — Tumanov_ZeroFalse_ISCRA_2026_v1.5.pptx и текст речи SPEECH_ISCRA_v1.5.md"
   note_ru: "Property- и trace-сработки доказываются по-разному: один универсальный вопрос «покажи путь атаки» похоронил 140 из 363 реальных уязвимостей на 38 классах дефектов. Роутер по структуре доказательства, подтипы P0–P6, evidence-gate, экзамен против 2 546 решений людей."
